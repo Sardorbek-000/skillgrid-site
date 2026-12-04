@@ -1,0 +1,12 @@
+{
+  "latest": "3.3.0",
+  "released": "2026-12-04",
+  "notes": {
+    "en": "Profiles with an optional PIN, a new logo, and preparation for cloud sync.",
+    "ru": "Профили с PIN-кодом по желанию, новый логотип и подготовка к синхронизации."
+  },
+  "links": {
+    "download": "https://github.com/Sardorbek-000/skillgrid-site/releases/latest",
+    "notes": "https://sardorbek-000.github.io/skillgrid-site/#whats-new"
+  }
+}

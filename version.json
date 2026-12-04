@@ -1,9 +1,9 @@
 {
-  "latest": "3.3.0",
+  "latest": "3.4.0",
   "released": "2026-12-04",
   "notes": {
-    "en": "Profiles with an optional PIN, a new logo, and preparation for cloud sync.",
-    "ru": "Профили с PIN-кодом по желанию, новый логотип и подготовка к синхронизации."
+    "en": "Welcome screen with a starter pack, a guided tour, First quests, update notices, and a Legal section on the About page.",
+    "ru": "Экран приветствия со стартовым набором, экскурсия, «Первые квесты», уведомления о новых версиях и раздел «Правовая информация»."
   },
   "links": {
     "download": "https://github.com/Sardorbek-000/skillgrid-site/releases/latest",

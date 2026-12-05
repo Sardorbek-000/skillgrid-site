@@ -1,9 +1,9 @@
 {
-  "latest": "3.4.1",
-  "released": "2026-12-04",
+  "latest": "3.5.0",
+  "released": "2026-12-05",
   "notes": {
-    "en": "Windows release (installer + portable), Linux build for older distributions, an error log with an \"Open log folder\" button, and better-protected builds.",
-    "ru": "Версия для Windows (установщик + портативная), Linux-сборка для более старых дистрибутивов, журнал ошибок с кнопкой «Открыть папку журнала» и лучше защищённые сборки."
+    "en": "A completely new look: cyber/neon design, 5 themes (the original look stays as an option), reward effects, animated background and optional sounds.",
+    "ru": "Совершенно новый вид: кибер/неон дизайн, 5 тем (прежний вид остаётся как вариант), эффекты наград, живой фон и звуки по желанию."
   },
   "links": {
     "download": "https://github.com/Sardorbek-000/skillgrid-site/releases/latest",

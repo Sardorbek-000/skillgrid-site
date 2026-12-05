@@ -41,4 +41,4 @@ Skillgrid is free for personal use. Please share the link to this page, not the 
 
 <sub>This repository holds the website, the downloads (Releases) and `version.json`, which Skillgrid reads to tell
 users about new versions. It contains no program source code.
-© 2026 Sardorbek Sayfullaev Gofurjonovich. All rights reserved.</sub>
+© 2026 Sayf Studio (Sardorbek Sayfullaev Gofurjonovich). All rights reserved.</sub>

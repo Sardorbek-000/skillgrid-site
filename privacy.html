@@ -17,7 +17,7 @@
 <pre>Skillgrid — RPG Planner
 Privacy Policy
 
-Effective 4 December 2026. Online version:
+Effective 11 December 2026. Online version:
 <a href="https://sardorbek-000.github.io/skillgrid-site/privacy.html">https://sardorbek-000.github.io/skillgrid-site/privacy.html</a>
 
 Who we are: Skillgrid is made by Sayf Studio: Sardorbek Sayfullaev Gofurjonovich
@@ -33,7 +33,10 @@ IN SHORT
 1. DATA STORED ON YOUR COMPUTER
    Your tasks, goals, notes, categories, achievements, rewards, XP, coins,
    settings and profiles are saved in a database on your computer:
-     Windows  %APPDATA%\Skillgrid
+     Windows  %APPDATA%\Skillgrid  (Microsoft Store version: Windows keeps it
+              in the app's own folder, %LOCALAPPDATA%\Packages\
+              SayfStudio.SkillgridRPGPlanner_...\LocalCache\Roaming\Skillgrid;
+              Settings shows the exact path)
      macOS    ~/Library/Application Support/Skillgrid
      Linux    ~/.local/share/skillgrid
    (or the folder you choose in Settings). Automatic backups are saved there
@@ -79,7 +82,9 @@ IN SHORT
    Because we hold no personal data about you, there is nothing for us to
    access, correct or delete. Your data is in the folder above: you can copy or
    delete it at any time. Uninstalling Skillgrid keeps your data on purpose;
-   delete the folder to remove it. Questions or complaints: write to the email
+   delete the folder to remove it. Exception: Windows deletes the data of the
+   Microsoft Store version when you uninstall it, so export a backup first
+   (Settings -> Export backup) if you want to keep it. Questions or complaints: write to the email
    above. If you are in the EU/EEA or UK, you also have the right to complain
    to your data protection authority.
 

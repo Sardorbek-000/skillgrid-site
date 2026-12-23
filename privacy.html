@@ -17,7 +17,7 @@
 <pre>Skillgrid — RPG Planner
 Privacy Policy
 
-Effective 11 December 2026. Online version:
+Effective 24 December 2026. Online version:
 <a href="https://sardorbek-000.github.io/skillgrid-site/privacy.html">https://sardorbek-000.github.io/skillgrid-site/privacy.html</a>
 
 Who we are: Skillgrid is made by Sayf Studio: Sardorbek Sayfullaev Gofurjonovich
@@ -26,15 +26,17 @@ Contact: <a href="mailto:skillgrid.rpg.planner@gmail.com">skillgrid.rpg.planner@
 
 IN SHORT
   * Skillgrid has no account, no ads, no analytics and no tracking.
-  * Everything you enter stays on your own computer. We never receive it.
-  * The only automatic internet connection is a once-a-day check for a new
-    version, which you can turn off.
+  * Everything you enter stays on your own device, unless you turn on the
+    optional cloud backup. The backup is encrypted on your device first, so
+    we can not read it.
+  * The only automatic internet connections are a once-a-day check for a new
+    version, which you can turn off, and the cloud backup if you turned it on.
 
 1. DATA STORED ON YOUR COMPUTER
    Your tasks, goals, notes, categories, achievements, rewards, XP, coins,
    settings and profiles are saved in a database on your computer:
      Windows  %APPDATA%\Skillgrid  (Microsoft Store version: Windows keeps it
-              in the app's own folder, %LOCALAPPDATA%\Packages\
+              in the app&#x27;s own folder, %LOCALAPPDATA%\Packages\
               SayfStudio.SkillgridRPGPlanner_...\LocalCache\Roaming\Skillgrid;
               Settings shows the exact path)
      macOS    ~/Library/Application Support/Skillgrid
@@ -50,7 +52,7 @@ IN SHORT
    service synchronises (for example Dropbox or OneDrive), that service&#x27;s own
    privacy policy applies to the copy it stores.
 
-2. THE UPDATE CHECK (the only automatic connection)
+2. THE UPDATE CHECK
    Once a day, Skillgrid downloads a small public file
      <a href="https://sardorbek-000.github.io/skillgrid-site/version.json">https://sardorbek-000.github.io/skillgrid-site/version.json</a>
    to see if a newer version exists. The request contains only what every web
@@ -65,7 +67,35 @@ IN SHORT
    yours). Turn it off any time: Settings -&gt; System -&gt; &quot;Check for updates once
    a day&quot;. Skillgrid never downloads or installs a program by itself.
 
-3. THINGS THAT HAPPEN ONLY WHEN YOU DO THEM
+3. ENCRYPTED CLOUD BACKUP (optional, off until you turn it on)
+   It exists in the computer and the Android app. When it is on, the app sends
+   a copy of the open profile (database and own icons, no background picture)
+   to our server once a day and when you press &quot;Back up now&quot;.
+   * Encryption: the copy is encrypted on your device (AES-256-GCM) with a key
+     made from your sync code. The code and the key are never sent to us. We
+     can not read your backup, and we can not restore a lost code.
+   * What the server stores: a random-looking account number and a hash of a
+     login key (both made from the sync code), a random number for each device,
+     the encrypted backups, their size, the time of each upload, and the days
+     the account was made and last used. No name, no email address.
+   * IP address: our server program does not store it. It is used for a moment
+     to limit too many requests.
+   * Who runs the server: Cloudflare, Inc. (USA) stores the data for us and may
+     process it in other countries. Like any provider it handles IP addresses
+     to deliver and protect the service:
+       <a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a>
+   * How long: the newest 3 backups of each device (12 at most). &quot;Delete my
+     cloud data&quot; in the settings deletes everything from our database at once;
+     Cloudflare&#x27;s own recovery copies of it disappear within 30 days. An
+     account not used for 18 months, or without any backup after 7 days, is
+     deleted by itself.
+   * Why: to give you the backup you asked for (performance of a contract).
+   * The sync code is kept on your device so that the daily backup works.
+     Anyone with the code can read your backups: keep it secret.
+   * Scanning the QR code: the camera picture is only used on the phone to read
+     the code. It is not saved or sent.
+
+4. THINGS THAT HAPPEN ONLY WHEN YOU DO THEM
    * Links (download page, Telegram, Instagram, GitHub, email) open in your
      browser or email program; those services&#x27; privacy policies apply.
    * AI helper: Skillgrid writes a request file on your computer. Skillgrid
@@ -75,22 +105,24 @@ IN SHORT
      computer, where you choose.
    * Reminders are shown by your own operating system.
 
-4. CHILDREN
-   Skillgrid does not collect personal data from anyone, including children.
+5. CHILDREN
+   Skillgrid does not ask anyone, including children, for a name, an email
+   address or other contact data.
 
-5. YOUR RIGHTS
-   Because we hold no personal data about you, there is nothing for us to
-   access, correct or delete. Your data is in the folder above: you can copy or
+6. YOUR RIGHTS
+   Without the cloud backup we hold no data about you. With it, we hold only
+   the encrypted data described in section 3; you can download and delete it
+   yourself in the settings. We can not find your backups by name, because we
+   do not know whose they are. Your own data is in the folder above: you can copy or
    delete it at any time. Uninstalling Skillgrid keeps your data on purpose;
    delete the folder to remove it. Exception: Windows deletes the data of the
    Microsoft Store version when you uninstall it, so export a backup first
-   (Settings -> Export backup) if you want to keep it. Questions or complaints: write to the email
+   (Settings -&gt; Export backup) if you want to keep it. Questions or complaints: write to the email
    above. If you are in the EU/EEA or UK, you also have the right to complain
    to your data protection authority.
 
-6. CHANGES
-   If Skillgrid ever starts collecting data (for example an optional account or
-   cloud sync in a future version), it will be optional, shown clearly in the
+7. CHANGES
+   If Skillgrid ever starts collecting more data, it will be optional, shown clearly in the
    program, and this policy will be updated first, with a new date.
 </pre>
 </main>
